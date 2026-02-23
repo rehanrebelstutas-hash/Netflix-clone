@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background-color:black;
+    font-family: 'Poppins', sans-serif;
+}
+.main{
+    background-image:url("assets/images/bg.jpg");
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size:cover;
+    height:644px;
+    position:relative;
+}
+
+.box{
+    background-color:black;
+    opacity:0.7;
+    height:644px;
+    width:100%;
+    position:absolute;
+    top:0;
+    left:0;
+}
+
+nav{
+    width:60%;
+    margin-left:auto;
+    margin-right:auto;
+    height:100px;
+}
+
+nav img{
+    width:130px;
+    margin-top:25px;
+}
+
+nav div{
+    float:right;
+    margin-top:30px;
+}
+
+nav button{
+    margin-left:10px;
+}
+
+.hero{
+    color:white;
+    text-align:center;
+    margin-top:120px;
+    padding-left:30px;
+    padding-right:30px;
+    position:relative;
+}
+
+.hero span{
+    display:block;
+    margin-top:15px;
+}
+
+.hero span.big{
+    font-size:48px;
+    font-weight:bold;
+}
+
+.hero span.medium{
+    font-size:24px;
+}
+
+.hero span.small{
+    font-size:20px;
+}
+
+.btn{
+    padding:5px 10px;
+    border:1px solid white;
+    background-color:transparent;
+    color:white;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+.btn-red{
+    background-color:red;
+    color:white;
+    padding:5px 25px;
+    border:none;
+}
+
+.btn-red-sm{
+    background-color:red;
+    color:white;
+}
+
+.hero-buttons{
+    margin-top:20px;
+}
+
+.hero-buttons input{
+    padding:8px;
+    width:250px;
+    background-color:rgba(0,0,0,0.7);
+    border:1px solid white;
+    color:white;
+}
+
+.separation{
+    height:7px;
+    background-color:rgb(46,44,44);
+}
+
+.first{
+    color:white;
+    width:70%;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:60px;
+    margin-bottom:60px;
+}
+
+.first div{
+    width:49%;
+    display:inline-block;
+    vertical-align:middle;
+}
+
+.first span{
+    display:block;
+    margin-top:15px;
+}
+
+.first .bigtext{
+    font-size:48px;
+    font-weight:bold;
+}
+
+.first .smalltext{
+    font-size:24px;
+}
+
+.secImg{
+    position:relative;
+}
+
+.secImg img{
+    width:555px;
+}
+
+.secImg video{
+    position:absolute;
+    top:50px;
+    left:0;
+    width:555px;
+}
+
+.faq{
+    background-color:black;
+    color:white;
+    padding:40px;
+}
+
+.faq h2{
+    text-align:center;
+    font-size:48px;
+    margin-bottom:30px;
+}
+
+.faqbox{
+    background-color:#2d2d2d;
+    width:60%;
+    margin-left:auto;
+    margin-right:auto;
+    padding:25px;
+    margin-top:20px;
+    font-size:24px;
+}
+
+.faqbox:hover{
+    background-color:#414141;
+}
+
+.faqbox svg{
+    float:right;
+}
+
+footer{
+    color:white;
+    width:60%;
+    margin-left:auto;
+    margin-right:auto;
+    padding:60px 0;
+}
+
+.footer{
+    margin-top:30px;
+}
+
+.footer-item{
+    width:24%;
+    display:inline-block;
+    vertical-align:top;
+}
+
+.footer-item a{
+    display:block;
+    color:white;
+    font-size:14px;
+    margin-top:15px;
+}
